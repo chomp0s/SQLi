@@ -17,7 +17,7 @@ The `email` parameter on the login form is not properly sanitized and is passed 
 
 ## 🚀 Proof of Concept (PoC)
 
-The full PoC with step-by-step instructions and screenshots is available in the [SQLi_Login_Bypass_PoC.pdf] file in this repository.
+The full PoC with step-by-step instructions and screenshots is available in the [SQLi_Login_Bypass_PoC.pdf] or [SQLi_Login_Bypass_PoC.doc] file in this repository.
 
 **Payload used:**
 ```sql
